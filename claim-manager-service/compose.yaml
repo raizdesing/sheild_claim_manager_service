@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: claim_manager
+      POSTGRES_USER: claim_user
+      POSTGRES_PASSWORD: local_dev_only
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U claim_user -d claim_manager"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+    volumes:
+      - claim_pg:/var/lib/postgresql/data
+volumes:
+  claim_pg:

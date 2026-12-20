@@ -1,0 +1,14 @@
+server:
+  address: 127.0.0.1
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/claim_manager}
+    username: ${DB_USER:claim_user}
+    password: ${DB_PASS:local_dev_only}
+  jpa:
+    hibernate:
+      ddl-auto: update
+eureka:
+  instance:
+    prefer-ip-address: true
+    ip-address: 127.0.0.1

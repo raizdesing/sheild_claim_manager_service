@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASS}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+app:
+  policy:
+    base-url: ${POLICY_SERVICE_URL:http://policy-holder-service}
+    validation-path: ${POLICY_VALIDATION_PATH:/internal/policy-holder/validate_policy_id}
+    email-path: ${POLICY_EMAIL_PATH:/internal/policy-holder/get_customer_email}
+  sqs:
+    region: ${AWS_REGION:ap-southeast-2}
+    result-url: ${AI_RESULT_QUEUE_URL}
+    notification-url: ${CLAIM_NOTIFICATION_QUEUE_URL}

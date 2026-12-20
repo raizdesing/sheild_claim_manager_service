@@ -1,0 +1,5 @@
+# Created at 2026-12-16T03:07:12.823
+Boot Manifest-JAR contains absolute paths in classpath 'I:\Raiz\Desktop\Cloud Mini Project\gitHub_full_project\sheild_mutual_insurance_microservices\claim-manager-service\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

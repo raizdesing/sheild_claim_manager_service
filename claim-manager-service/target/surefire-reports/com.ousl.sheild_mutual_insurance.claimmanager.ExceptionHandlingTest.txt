@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.ousl.sheild_mutual_insurance.claimmanager.ExceptionHandlingTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.969 s -- in com.ousl.sheild_mutual_insurance.claimmanager.ExceptionHandlingTest
