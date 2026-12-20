@@ -1,11 +1,19 @@
+server:
+  port: ${SERVER_PORT:8082}
+  address: 0.0.0.0
+
 spring:
   datasource:
     url: ${DB_URL}
     username: ${DB_USER}
     password: ${DB_PASS}
+    driver-class-name: org.postgresql.Driver
+
   jpa:
     hibernate:
       ddl-auto: validate
+    show-sql: false
+
 app:
   policy:
     base-url: ${POLICY_SERVICE_URL:http://policy-holder-service}
@@ -15,3 +23,12 @@ app:
     region: ${AWS_REGION:ap-southeast-2}
     result-url: ${AI_RESULT_QUEUE_URL}
     notification-url: ${CLAIM_NOTIFICATION_QUEUE_URL}
+
+management:
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

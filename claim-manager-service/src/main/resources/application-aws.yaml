@@ -4,14 +4,16 @@ server:
 
 spring:
   datasource:
-    url: ${DB_URL:jdbc:postgresql://${DB_DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:claim_manager_service_db}
-    username: ${DB_USER:postgres}
-    password: ${DB_PASS:Ousl#12345}
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASS}
     driver-class-name: org.postgresql.Driver
+
   jpa:
     hibernate:
       ddl-auto: validate
-    show-sql: true
+    show-sql: false
+
 app:
   policy:
     base-url: ${POLICY_SERVICE_URL:http://policy-holder-service}
