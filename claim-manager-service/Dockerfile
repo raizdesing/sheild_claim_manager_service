@@ -28,6 +28,6 @@ COPY --from=build /app/target/*.jar app.jar
 
 USER appuser:appgroup
 
-EXPOSE 8080
+EXPOSE 808
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
